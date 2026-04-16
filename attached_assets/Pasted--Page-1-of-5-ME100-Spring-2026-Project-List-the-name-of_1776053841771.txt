@@ -1,0 +1,101 @@
+
+Page
+1
+of 5
+ME100 Spring 2026
+Project
+List the name of the participants (max four per team).
+Note: You may partner with anyone in ME100, not necessarily your lab partner.
+Name SID
+1 Objective
+The project combines what you have learned in the class in exciting IoT application you choose, build, and
+demonstrate.
+Perhaps you know just exactly what you are going to build (that will revolutionize the world and eclipse
+smart phones in pervasiveness). If you would like some ideas to start from, you may want to have a look
+at these links; you can find many more on the web: various electronics projects, robots or more (many of
+these ideas can be implemented with the parts from the lab), some cool ideas here, tons of ideas, not all
+electronics. Post resources to share on Piazza.
+Parts beyond those included in the lab kit are available from major (online) distributors. Specialized sources
+include (many more, just search the web):
+• Adafruit: breakout boards, etc., including the Huzzah32
+• Sparkfun: more breakout boards, e.g. the MPU9250 in the lab kit.
+• Pololu: motors, robotics.
+• Digikey or Mouser: huge inventories, cater to professionals.
+2 Organization
+The most important ingredient to a successful project is to stay organized. This document helps you with
+that. It is not to be turned in, but to help you brainstorm and monitor your project progress.
+You are welcome to work in the lab whenever space is available, but to avoid crowding, go to your scheduled
+lab session for milestone 1 checkoff. Instructors will also be available during scheduled lab hours to answer
+questions and help troubleshooting.
+Progress label When Goal
+Plan 3/30 . . . 4/10 Brainstorm project ideas, feasibility, etc. Establish your project
+group and fill out the google form. Begin working on the project.
+Idea Checkoff 4/13 . . . 4/17 In-person checkoff with a member of course staff. Finalize project
+outcome and establish 1-2 milestone achievements.
+Milestone 1 4/20 . . . 4/24 Make progress toward your milestone achievements and discuss
+work for next week/any plan changes.
+Milestone 2 4/27 . . . 5/1 Working towards near complete project, discuss final touches, and
+prepare for final demo and presentation.
+Demo 5/5 and 5/6,
+10:30am- 4 pm
+Give a short slideshow presentation of the motivation and results
+of your project, followed by a live demonstration.
+page 1 – version April 4, 2026
+3 Project Title
+4 Abstract and Features
+Choose a short and description of your project, including the motivation and goal, major elements, and
+capabilities.
+Be prepared to explain your project in detail to the instructor, and answer questions about the execution.
+This course is about IoT and Electronics, so naturally your project should leverage these! Below is a list
+of major IoT building blocks. For each, describe how your project is incorporating this concept. Not all
+projects require everything.
+Scoring is primarily based on the thoroughness and practicality of the plan, not the the scope. You may
+be asked to revise your plan, expanding or reducing the scope and provide additional information about
+execution.
+Sensing–acquire information from the “real world” such as environmental parameters, motion, location,
+etc). Describe how your project leverages sensing.
+Actuation–acting on the environment with motors, switches, light, sound, . . . .
+Computing–the program orchestrates the show, using data gathered from sensors to control the actuators
+and send and get data from the cloud. Explain the main programming tasks, proposed implementation and
+challenges you foresee.
+page 2 – version April 4, 2026
+Communication–communicate (wirelessly).
+5 Parts List
+List the parts used by your project. For each part, specify if you have it already (it is in your lab kit), and,
+if not, where you will get it. Verify that the list is complete and ascertain that you can get all parts in time
+to assemble and test your project! Be ready to explain how the parts you have chosen work, and how you
+will incorporate them in the project.
+Part In Lab Kit? If not, source
+6 Milestone 1
+Describe the objectives for the first milestone. E.g. parts ordered/received, hardware assembled, software
+written and tested.
+Describe and demonstrate the accomplishments for milestone 1.
+page 3 – version April 4, 2026
+Describe discrepancies between the original plan and the accomplishments, if any. Also list elements added
+to the project.
+Describe changes to the plan, if any. If anything turns out to be not feasible (e.g. since a part could not be
+obtained or does not function as expected), how are you going to modify the project to still achieve your
+goals?
+7 Milestone 2
+Describe the objectives for the second milestone. List major functionality and your testing plan.
+Describe and demonstrate the accomplishments for milestone 2.
+Describe discrepancies between the original plan and the accomplishments, if any. Also list elements added
+to the project.
+Describe changes to the plan, if any. If anything turns out to be not feasible, how are you going to modify
+the project to still achieve your goals? Hopefully there is nothing to report here, as we are close to the final
+deadline.
+page 4 – version April 4, 2026
+8 Final Project Presentation and Demo
+Describe what are you planning to present and demonstrate.
+Demos and presentations will be held during R& R week on May 5 and 6 from 10:30-4pm.
+Each team gets 7 minutes. Sign-up sheet can be found in the google form.
+9 Final Project Grading Outline
+The grading of your final project will be done by the course staff who attend your presentation. A breakdown
+and percentage outline is listed below. This is subject to change in efforts to promote non-AI sourced projects.
+Criteria Weight
+Meeting Project Requirements 30%
+Live Demo Functionality 30%
+Complexity 15%
+Creativity 10%
+Presentation 15%
+page 5 – version April 4, 2026

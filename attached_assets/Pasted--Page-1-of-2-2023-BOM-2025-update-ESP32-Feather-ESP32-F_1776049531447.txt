@@ -1,0 +1,92 @@
+
+Page
+1
+of 2
+2023 BOM 2025 update
+ESP32 Feather ESP32 Feather v2
+micro USB cable usb C-C cable
+DMM
+5V power supply
+barrel terminal adapter
+breadboard
+LiPo battery
+ultrasonic sensor
+INA219 power meter
+screwdriver
+IMU LSM6DSO
+QWIIC cable
+speaker
+solar panel
+servo upgraded to MG996R https://torqpro.com/product/mg946r/
+joystick
+NEW: display ssd1306 https://www.amazon.com/Dorhea-Display-SSD1306-Self-Luminous-Raspberry/dp/B07WPCPM5H
+jumper wires M-M
+jumper wires F-F upon request
+jumper wires F-M upon request
+Op amp, TLV2374I parts drawers
+resistor pack parts drawers
+res 10 Mohm parts drawers
+10k potentiometer parts drawers
+cap 0.01uF parts drawers
+cap 0.1uF parts drawers
+cap 1uF parts drawers
+cap 10uF parts drawers
+cap 100uF parts drawers
+Vendor info
+item Vendor PN alternate
+Inductor, 220 uH Digikey 811-2032-ND
+Photodiode Digikey 1830-INL-3APD80-ND
+ESD bags Digikey 2071-B12035-ND
+connectors for encoder cables Digikey A19054-ND $0.30
+M-M header jumpers Digikey S1032EC-40-ND $0.12
+Op amp, TLV2374I Digikey 296-12221-5-ND $1.66
+Inst Amp, INA126PA Digikey INA126PA-ND $2.50
+resistor, 0.1ohm 5W Digikey 696-1051-ND $0.66 PPC5D.10CT-ND
+3.3 zener Digikey 1N4728A-ND $0.08
+1 MEG Digikey 10MQBK-ND $0.01
+screwdriver Adafruit 3284 $1.00
+speaker Adafruit 1898 $1.48
+ESP32 Feather Adafruit 3619 $17.56 Digikey
+LiPo battery Adafruit 2750 $6.26 Digikey 1528-1858-ND
+INA219 power meter Adafruit 904 $10.00 Digikey 1528-1168-ND
+ultrasonic sensor Adafruit 4007 $3.50 Digikey 1528-2832-ND
+1k potentiometer Adafruit 356 $1.00 Digikey 1528-1997-ND
+5V power supply Adafruit 276 $7.95 Sparkfun TOL-15312
+thermocouple amp Adafruit 1778 $9.56 Digikey 1528-1407-ND
+load cell Adafruit 4540 $3.16 Digikey 1528-4540-ND
+DRV8833 Dual Motor Driver Carrier Pololu 2130 $6.95
+Pololu Micro Metal Gearmotor Bracket Pair Pololu 989 $2.30
+Aluminum Mounting Hub Pololu 1078 $4.46
+Hex (Allen) Wrench 0.05" Pololu 1064 $0.40
+Pololu item 352: 830-Point Breadboard Pololu 352 $3.97
+75:1 Micro Metal Gearmotor Pololu 2215 $12.71
+Magnetic Encoder Pair Kit Pololu 4761 $7.31
+encoder cable: 6-Pin Female JST SH Pololu 4763 $1.16
+FEETECH FS90 Micro Servo Pololu 2818 $3.53
+resistor pack Sparkfun COM-10969 $8.00
+IMU Sparkfun SEN-18020 $12.00
+INA126 Jameco 825934 $2.29
+cap 0.01uF Jameco 849362
+cap 0.1uF Jameco 2289863
+cap 1uF Jameco 330431
+cap 10uF Jameco 1946367
+cap 100uF Jameco 2230539
+LED yellow Jameco 34825 697696
+LED red Jameco 333973
+LED green Jameco 2193897
+pushbutton Jameco 2162791 Pololu 1400
+mosfet (small) BS170 Jameco 256031
+mosfet (big) STP16NF06L Jameco 2001373
+micro USB cable Jameco 2135064 $2.00
+Z87 safety glasses Jameco 2283479 $1.95
+Load cell amp HX711-based Amazon B00XT0OY5A
+K-type thermocouple Amazon B07Q7T8W22 $2.00
+DMM Amazon ASIMT33D $13.00 Amazon B01N9QW620
+craft sticks Amazon B07SG4YMYL Amazon B07SG4KBS7
+brass fasteners Amazon B002YK4IHA
+barrel terminal adapter Amazon B015OCV5Y8 B077Q5NYPX
+jumper wires F-F Amazon B07QXXMWRZ
+jumper wires F-M Amazon B07QXXMWRZ
+jumper wires M-M Amazon B07QXXMWRZ
+solar panel Amazon B07JLFC2B1 $4.00 Amazon B07JLYRJ59
+1n34A Amazon
